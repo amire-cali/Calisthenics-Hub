@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endurance | Calisthenics Evolution</title>
+<link rel="stylesheet" href="programme.css">
+</head>
+<body>
+<header class="header">
+  <h1>Programme Endurance</h1>
+  <p>Travaille ton endurance selon ton niveau.</p>
+</header>
+
+<main class="content">
+  <section class="level-program">
+    <!-- Débutant -->
+    <div class="endurance debutant">
+      <h2>Débutant</h2>
+      <ul>
+        <li>Jumping Jacks 3x30s</li>
+        <li>Mountain Climbers 3x20</li>
+        <li>Step-ups 3x10</li>
+        <li>Plank 3x15s</li>
+      </ul>
+    </div>
+
+    <!-- Intermédiaire -->
+    <div class="endurance intermediaire">
+      <h2>Intermédiaire</h2>
+      <ul>
+        <li>Burpees 3x15</li>
+        <li>High Knees 3x45s</li>
+        <li>Lunges sautés 3x12</li>
+        <li>Plank 3x60s</li>
+        <li>Mountain Climbers 3x30</li>
+      </ul>
+    </div>
+
+    <!-- Avancé / Pro -->
+    <div class="endurance avance">
+      <h2>Avancé / Pro</h2>
+      <ul>
+        <li>Burpees explosifs 4x20</li>
+        <li>Jump Squats 4x15</li>
+        <li>Lunges sautés 4x15</li>
+        <li>Plank / Side Plank 4x60s</li>
+        <li>High Knees 4x60s</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <button class="btn back" onclick="window.location.href='choix_programme.html'">← Retour aux Programmes</button>
+  <p>© 2025 Amire Arab — Calisthenics Evolution</p>
+</footer>
+
+<script>
+const niveau = localStorage.getItem('userLevel') || "debutant";
+document.querySelectorAll('.level-program > div').forEach(div => {
+  div.style.display = div.classList.contains(niveau) ? 'block' : 'none';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Force | Calisthenics Evolution</title>
+<link rel="stylesheet" href="programme.css">
+</head>
+<body>
+<header class="header">
+  <h1>Programme Force</h1>
+  <p>Renforce ton corps selon ton niveau.</p>
+</header>
+
+<main class="content">
+  <section class="level-program">
+    <!-- Débutant -->
+    <div class="force debutant">
+      <h2>Débutant</h2>
+      <ul>
+        <li>Wall Push-ups 3x10</li>
+        <li>Air Squats 3x12</li>
+        <li>Assisted Pull-ups 3x5</li>
+        <li>Knee Plank 3x15s</li>
+      </ul>
+    </div>
+
+    <!-- Intermédiaire -->
+    <div class="force intermediaire">
+      <h2>Intermédiaire</h2>
+      <ul>
+        <li>Incline Push-ups 4x12</li>
+        <li>Pull-ups 3x8</li>
+        <li>Dips sur banc 3x12</li>
+        <li>Pistol Squats assistés 3x10</li>
+        <li>Plank 3x45s</li>
+      </ul>
+    </div>
+
+    <!-- Avancé / Pro -->
+    <div class="force avance">
+      <h2>Avancé / Pro</h2>
+      <ul>
+        <li>Explosive Push-ups 5x15</li>
+        <li>Weighted Pull-ups 4x10</li>
+        <li>Pistol Squats 4x12</li>
+        <li>Planche complète 4x30s</li>
+        <li>L-sit Push-ups 3x12</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <button class="btn back" onclick="window.location.href='choix_programme.html'">← Retour aux Programmes</button>
+  <p>© 2025 Amire Arab — Calisthenics Evolution</p>
+</footer>
+
+<script>
+const niveau = localStorage.getItem('userLevel') || "debutant";
+document.querySelectorAll('.level-program > div').forEach(div => {
+  div.style.display = div.classList.contains(niveau) ? 'block' : 'none';
+});
+</script>
+</body>
+</html>

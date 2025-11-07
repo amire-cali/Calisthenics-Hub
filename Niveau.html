@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Choisir Niveau | Calisthenics Evolution</title>
+<link rel="stylesheet" href="programme.css">
+</head>
+<body>
+<header class="header">
+  <h1>Détermine ton niveau</h1>
+  <p>Avant de commencer, choisis ton niveau actuel pour adapter ton programme.</p>
+</header>
+
+<main class="content" style="text-align:center;">
+  <button class="btn" onclick="setNiveau('debutant')">Débutant</button>
+  <button class="btn" onclick="setNiveau('intermediaire')">Intermédiaire</button>
+  <button class="btn" onclick="setNiveau('avance')">Avancé / Pro</button>
+</main>
+
+<footer class="footer">
+  <p>© 2025 Amire Arab — Calisthenics Evolution</p>
+</footer>
+
+<script>
+function setNiveau(niveauChoisi) {
+  localStorage.setItem('userLevel', niveauChoisi);
+  window.location.href = 'choix_programme.html';
+}
+</script>
+</body>
+</html>
